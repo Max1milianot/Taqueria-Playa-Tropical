@@ -1,0 +1,776 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taqueria Playa Tropical | Authentic Mexican Food | New Westminster, BC</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@700&family=Pacifico&family=Poppins:wght@600&family=Roboto&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/x-icon" href="assets/favicon.ico">
+</head>
+<body>
+    <!-- HEADER & NAVIGATION -->
+    <header class="main-header">
+        <div class="container header-container">
+            <!-- Logo -->
+            <div class="logo">
+                <a href="#">
+                    <!-- We'll use an SVG or image for the final logo. For now, text. -->
+                    <h1><span class="logo-icon">🌴</span> Taqueria Playa Tropical</h1>
+                </a>
+            </div>
+
+            <!-- Desktop Navigation -->
+            <nav class="desktop-nav">
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#menu">Menu</a></li>
+                    <li><a href="#gallery">Gallery</a></li>
+                    <li><a href="#hours-location">Hours & Location</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+            <!-- Mobile Navigation Toggle -->
+            <button class="mobile-nav-toggle" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+        </div>
+
+        <!-- Mobile Navigation Menu -->
+        <nav class="mobile-nav">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#menu">Menu</a></li>
+                <li><a href="#gallery">Gallery</a></li>
+                <li><a href="#hours-location">Hours & Location</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section id="home" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h2 class="hero-title">Tropical Flavor in Every Bite</h2>
+            <p class="hero-subtitle">Authentic Mexican food with the freshness of the BC coast.</p>
+            <div class="hero-buttons">
+                <a href="#menu" class="btn btn-primary">View Menu</a>
+                <a href="#hours-location" class="btn btn-secondary">Find Us</a>
+            </div>
+        </div>
+        <!-- Wave Divider -->
+        <div class="wave-divider">
+            <svg viewBox="0 0 1200 120" preserveAspectRatio="none">
+                <path d="M321.39,56.44c58-10.79,114.16-30.13,172-41.86,82.39-16.72,168.19-17.73,250.45-.39C823.78,31,906.67,72,985.66,92.83c70.05,18.48,146.53,26.09,214.34,3V0H0V27.35A600.21,600.21,0,0,0,321.39,56.44Z"></path>
+            </svg>
+        </div>
+    </section>
+
+<!-- MENU SECTION -->
+<section id="menu" class="menu-section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Our Menu</h2>
+            <p class="section-subtitle">Authentic flavors from the Mexican coast</p>
+            <div class="tropical-divider">
+                <span class="palm">🌴</span>
+                <span class="chili">🌶️</span>
+                <span class="lime">🍋</span>
+            </div>
+        </div>
+
+        <!-- Menu Navigation (for filtering) -->
+        <nav class="menu-categories">
+            <button class="category-btn active" data-category="all">All</button>
+            <button class="category-btn" data-category="appetizers">Appetizers & Soups</button>
+            <button class="category-btn" data-category="tacos">Tacos & Burritos</button>
+            <button class="category-btn" data-category="mains">Main Platters</button>
+            <button class="category-btn" data-category="tortas">Tortas & Kids</button>
+            <button class="category-btn" data-category="drinks">Drinks & Sides</button>
+        </nav>
+
+        <!-- MENU ITEMS GRID -->
+        <div class="menu-grid">
+            
+            <!-- APPETIZERS & SOUPS -->
+            <div class="menu-category" id="appetizers">
+                <h3 class="category-title">Appetizers & Soups</h3>
+                <div class="category-divider"></div>
+                
+                <div class="menu-items">
+                    <!-- Item 1 -->
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-title">BEST TORTILLA SOUP! <span class="item-price">$13.00</span></h4>
+                        </div>
+                        <p class="item-description">Shredded chicken with fried strips of corn tortillas in a tomato-based Mexican soup with chicken stock, chiles, avocado, mozzarella cheese and sour cream.</p>
+                    </div>
+                    
+                    <!-- Item 2 -->
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-title">GUACAMOLE <span class="item-price">$9.00</span></h4>
+                        </div>
+                        <p class="item-description">Fresh avocados mixed with cilantro, onion, tomato and pickled jalapenos, served with chips.</p>
+                    </div>
+                    
+                    <!-- Item 3 -->
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-title">NACHOS <span class="item-price">$16.00</span></h4>
+                        </div>
+                        <p class="item-description">Corn tortilla chips topped with melted mozzarella cheese, refried beans, sour cream, pickled jalapenos, guacamole, onion, cilantro, lettuce and tomatoes.</p>
+                        <p class="item-note">Half order $10.50 | Add chicken or shredded beef $3.50</p>
+                    </div>
+                    
+                    <!-- Item 4 -->
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-title">POZOLE ROJO <span class="item-price">$16.00</span></h4>
+                        </div>
+                        <p class="item-description">A traditional Mexican red pozole made with shredded pork and hominy. Served with lettuce, onion, cilantro, lime and two crispy corn tortillas.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TACOS & BURRITOS -->
+            <div class="menu-category" id="tacos">
+                <h3 class="category-title">Tacos & Burritos</h3>
+                <div class="category-divider"></div>
+                
+                <div class="menu-items">
+                    <!-- Item 1 -->
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-title">TACOS <span class="item-price">$3.00 EACH</span></h4>
+                        </div>
+                        <p class="item-description">One soft corn tortilla with your choice:</p>
+                        <ul class="item-options">
+                            <li><strong>Carne Asada:</strong> Grilled steak, tomato, onion, cilantro.</li>
+                            <li><strong>Pastor:</strong> Marinated pork, onion, cilantro, pineapple.</li>
+                            <li><strong>Alambre:</strong> Grilled chicken breast, green peppers, onion and melted cheese.</li>
+                            <li><strong>Camarón or Pescado:</strong> Shrimp or Fish with garlic, celery, onion, cilantro and melted cheese.</li>
+                            <li><strong>Vegetariano:</strong> Refried beans, sour cream, cheese, guacamole, lettuce, cilantro, onion and tomato.</li>
+                        </ul>
+                        <p class="item-note">Add a side of GUACAMOLE – $3.00</p>
+                    </div>
+                    
+                    <!-- Item 2 -->
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-title">BURRITOS <span class="item-price">$14.50</span></h4>
+                        </div>
+                        <p class="item-description">A rolled 11 inch flour tortilla stuffed with your choice from below and a side of sour cream and guacamole:</p>
+                        <ul class="item-options">
+                            <li><strong>Pastor:</strong> Marinated pork, cheese, onion, cilantro, pineapple</li>
+                            <li><strong>Carne Asada:</strong> Grilled steak, cheese, onion, tomato and cilantro</li>
+                            <li><strong>Alambre:</strong> Grilled chicken breast, green peppers, onion and melted cheese</li>
+                            <li><strong>Vegetariano:</strong> Refried beans, rice, cheese, lettuce, tomato, onion and cilantro</li>
+                        </ul>
+                        <p class="item-note">*ADD RICE AND BEANS INSIDE OF ANY BURRITO $0.50</p>
+                    </div>
+                    
+                    <!-- Item 3 -->
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-title">MONSTER BURRITO <span class="item-price">$17.00</span></h4>
+                        </div>
+                        <p class="item-description">A rolled 12 inch flour tortilla stuffed with your choice of burrito meat and: Rice, beans, lettuce, onion, tomato, and cilantro. Topped with salsa verde OR salsa roja, cheese and sour cream.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MAIN PLATTERS -->
+            <div class="menu-category" id="mains">
+                <h3 class="category-title">Main Platters</h3>
+                <div class="category-divider"></div>
+                
+                <div class="menu-items">
+                    <!-- Item 1 -->
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-title">QUESADILLAS <span class="item-price">$13.50</span></h4>
+                        </div>
+                        <p class="item-description">A folded 11 inch flour tortilla stuffed with your choice from below and a side of sour cream and guacamole.</p>
+                        <ul class="item-options">
+                            <li><strong>Carne Asada:</strong> Grilled steak, cheese, onion and cilantro</li>
+                            <li><strong>Pastor:</strong> Marinated pork, cheese, onion, cilantro, pineapple</li>
+                            <li><strong>Choriqueso (Pork):</strong> Mexican chorizo, cheese, onion and cilantro</li>
+                            <li><strong>Camarón or Pescado:</strong> Shrimp or Fish with melted cheese, garlic, celery, onion and cilantro</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Item 2 -->
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-title">BIRRIA <span class="item-price">$16.00</span></h4>
+                        </div>
+                        <p class="item-description">Served with consommé, pickled onions, and lime.</p>
+                        <ul class="item-options">
+                            <li><strong>Birria Tacos:</strong> Three crispy corn tortillas filled with tender beef and cheese.</li>
+                            <li><strong>Birria Quesadilla:</strong> One crispy flour tortilla filled with tender beef and cheese.</li>
+                        </ul>
+                        <p class="item-note">**add another taco for $5.00 | **add extra consommé for $4.00</p>
+                    </div>
+                    
+                    <!-- Item 3 -->
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-title">FAJITAS <span class="item-price">$18.50</span></h4>
+                        </div>
+                        <p class="item-description">Strips of chicken, steak OR shrimp, sautéed with onions, green, yellow and red bell peppers. Topped with mozzarella cheese with a side of rice, guacamole and three corn tortillas.</p>
+                    </div>
+                    
+                    <!-- Item 4 -->
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-title">CARNE ASADA* <span class="item-price">$18.50</span></h4>
+                        </div>
+                        <p class="item-description">Grilled ribeye steak with a side of rice, refried beans, guacamole, pico de gallo and three corn tortillas.</p>
+                    </div>
+                    
+                    <!-- Item 5 -->
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-title">PLAYA PLATTER <span class="item-price">$31.50</span></h4>
+                        </div>
+                        <p class="item-description">Perfect to share. Chuck filet steak, grilled chicken breast, shrimp, rice, beans, guacamole, pico de gallo, small salad and corn tortillas.</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TORTAS & KIDS -->
+            <div class="menu-category" id="tortas">
+                <h3 class="category-title">Tortas & Kids Menu</h3>
+                <div class="category-divider"></div>
+                
+                <div class="menu-items">
+                    <!-- Item 1 -->
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-title">TORTAS <span class="item-price">$12.00</span></h4>
+                        </div>
+                        <p class="item-description">A toasted bun filled with your choice from below!</p>
+                        <ul class="item-options">
+                            <li><strong>Pastor:</strong> Marinated pork, melted cheese, tomato, pineapple, cilantro, lettuce, onion, mayo, and guacamole.</li>
+                            <li><strong>Carne Asada:</strong> Grilled steak, melted cheese, cilantro, onion, tomato, lettuce, mayo, and guacamole.</li>
+                            <li><strong>Lengua:</strong> Braised beef tongue, onion, cilantro, tomato, lettuce, mayo, and guacamole.</li>
+                        </ul>
+                    </div>
+                    
+                    <!-- Item 2 -->
+                    <div class="menu-item">
+                        <div class="item-header">
+                            <h4 class="item-title">KIDS MENU <span class="item-price">$10.00</span></h4>
+                        </div>
+                        <p class="item-description">10 Years and under</p>
+                        <ul class="item-options">
+                            <li><strong>Queso Quesadilla:</strong> Served with a side of sour cream and apple juice.</li>
+                            <li><strong>Two Chicken and Cheese Tacos:</strong> Served with a small side of rice, beans and apple juice.</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DRINKS & SIDES -->
+            <div class="menu-category" id="drinks">
+                <h3 class="category-title">Drinks & Sides</h3>
+                <div class="category-divider"></div>
+                
+                <div class="menu-items">
+                    <div class="drinks-grid">
+                        <!-- Drinks Column -->
+                        <div class="drinks-column">
+                            <h4 class="drinks-title">Beverages</h4>
+                            <div class="drink-item">
+                                <span class="drink-name">HORCHATA</span>
+                                <span class="drink-price">$4.00</span>
+                            </div>
+                            <div class="drink-item">
+                                <span class="drink-name">JAMAICA HIBISCUS</span>
+                                <span class="drink-price">$4.00</span>
+                            </div>
+                            <div class="drink-item">
+                                <span class="drink-name">COKE, DIET COKE, SPRITE, ICED TEA, GINGER ALE, CLUB SODA</span>
+                                <span class="drink-price">$3.00</span>
+                            </div>
+                        </div>
+                        
+                        <!-- Sides Column -->
+                        <div class="sides-column">
+                            <h4 class="sides-title">Sides</h4>
+                            <div class="sides-grid">
+                                <div class="side-item">
+                                    <span class="side-name">Traditional Rice</span>
+                                    <span class="side-price">$3.50</span>
+                                </div>
+                                <div class="side-item">
+                                    <span class="side-name">Refried Beans</span>
+                                    <span class="side-price">$3.50</span>
+                                </div>
+                                <div class="side-item">
+                                    <span class="side-name">Side Guacamole</span>
+                                    <span class="side-price">$3.00</span>
+                                </div>
+                                <div class="side-item">
+                                    <span class="side-name">Side of 3 tortillas</span>
+                                    <span class="side-price">$1.50</span>
+                                </div>
+                                <div class="side-item">
+                                    <span class="side-name">Corn Chips</span>
+                                    <span class="side-price">$1.50</span>
+                                </div>
+                                <div class="side-item">
+                                    <span class="side-name">Flour tortilla</span>
+                                    <span class="side-price">$1.50</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <!-- Dessert -->
+                    <div class="menu-item dessert-item">
+                        <div class="item-header">
+                            <h4 class="item-title">DESSERT? <span class="item-price">$7.00</span></h4>
+                        </div>
+                        <p class="item-description">Churros · Tres Leches · Flan</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Menu Note -->
+        <div class="menu-note">
+            <p>Fresh food takes time to cook, and the components of your meal are made by hand in a small kitchen. Food modifications may not be possible during peak hours. Many thanks, TPT</p>
+        </div>
+    </div>
+</section>
+<!-- HOURS & LOCATION SECTION -->
+<section id="hours-location" class="hours-location-section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Visit Us</h2>
+            <p class="section-subtitle">We're waiting to serve you authentic Mexican flavors</p>
+            <div class="tropical-divider">
+                <span class="palm">🌴</span>
+                <span class="wave">🌊</span>
+                <span class="taco">🌮</span>
+            </div>
+        </div>
+
+        <div class="hours-location-grid">
+            <!-- LEFT COLUMN: HOURS -->
+            <div class="hours-card">
+                <div class="card-header">
+                    <h3 class="card-title">
+                        <span class="icon">🕐</span>
+                        Opening Hours
+                    </h3>
+                    <p class="card-subtitle">Serving fresh food daily</p>
+                </div>
+                
+                <div class="hours-list">
+                    <div class="day-row">
+                        <span class="day">Monday</span>
+                        <span class="hours">11:00 a.m. – 9:00 p.m.</span>
+                    </div>
+                    <div class="day-row">
+                        <span class="day">Tuesday</span>
+                        <span class="hours">11:00 a.m. – 9:00 p.m.</span>
+                    </div>
+                    <div class="day-row">
+                        <span class="day">Wednesday</span>
+                        <span class="hours">11:00 a.m. – 9:00 p.m.</span>
+                    </div>
+                    <div class="day-row">
+                        <span class="day">Thursday</span>
+                        <span class="hours">11:00 a.m. – 9:00 p.m.</span>
+                    </div>
+                    <div class="day-row">
+                        <span class="day">Friday</span>
+                        <span class="hours">11:00 a.m. – 9:00 p.m.</span>
+                    </div>
+                    <div class="day-row">
+                        <span class="day">Saturday</span>
+                        <span class="hours">11:00 a.m. – 9:00 p.m.</span>
+                    </div>
+                    <div class="day-row highlight">
+                        <span class="day">Sunday</span>
+                        <span class="hours">11:00 a.m. – 9:00 p.m.</span>
+                    </div>
+                </div>
+                
+                <div class="hours-note">
+                    <p>📍 <strong>Note:</strong> We're open 7 days a week! Perfect for weekend family dinners.</p>
+                </div>
+            </div>
+
+            <!-- RIGHT COLUMN: LOCATION & MAP -->
+            <div class="location-card">
+                <div class="card-header">
+                    <h3 class="card-title">
+                        <span class="icon">📍</span>
+                        Our Location
+                    </h3>
+                    <p class="card-subtitle">Find us in beautiful New Westminster</p>
+                </div>
+                
+                <div class="address-info">
+                    <div class="address-item">
+                        <span class="address-icon">🏠</span>
+                        <div class="address-text">
+                            <h4>Address</h4>
+                            <p>334- 6th Street, New Westminster<br>British Columbia, Canada</p>
+                        </div>
+                    </div>
+                    
+                    <div class="address-item">
+                        <span class="address-icon">📞</span>
+                        <div class="address-text">
+                            <h4>Phone Number</h4>
+                            <p><a href="tel:604-544-5006">(604) 544-5006</a></p>
+                        </div>
+                    </div>
+                    
+                    <div class="address-item">
+                        <span class="address-icon">🚗</span>
+                        <div class="address-text">
+                            <h4>Parking</h4>
+                            <p>Street parking available<br>Nearby public parking lots</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Google Maps Embed -->
+                <div class="map-container">
+                    <div class="map-wrapper">
+                        <!-- Using Google Maps Embed API -->
+                        <iframe 
+                            src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2606.926851492992!2d-122.91632262344467!3d49.20145007138115!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x5485d3924035a99b%3A0x6e12de6682af4bb0!2s334%206%20St%2C%20New%20Westminster%2C%20BC%20V3L%203B2%2C%20Canada!5e0!3m2!1sen!2sus!4v1699483456789!5m2!1sen!2sus" 
+                            width="100%" 
+                            height="300" 
+                            style="border:0;" 
+                            allowfullscreen="" 
+                            loading="lazy" 
+                            referrerpolicy="no-referrer-when-downgrade"
+                            title="Taqueria Playa Tropical Location"
+                            class="google-map">
+                        </iframe>
+                        <div class="map-overlay"></div>
+                    </div>
+                    
+                    <div class="map-actions">
+                        <a href="https://goo.gl/maps/example" target="_blank" class="btn btn-map">
+                            <span>📱</span> Open in Google Maps
+                        </a>
+                        <a href="https://maps.apple.com/?q=Taqueria+Playa+Tropical+New+Westminster" target="_blank" class="btn btn-map">
+                            <span>🗺️</span> Open in Apple Maps
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CTA BANNER -->
+        <div class="cta-banner">
+            <div class="cta-content">
+                <h3>Craving our flavors?</h3>
+                <p>Call now to place your order for pickup or dine-in with us today!</p>
+                <a href="tel:604-544-5006" class="btn btn-cta">
+                    <span class="phone-icon">📞</span> Call (604) 544-5006
+                </a>
+            </div>
+            <div class="cta-decoration">
+                <span class="deco-1">🌮</span>
+                <span class="deco-2">🍹</span>
+                <span class="deco-3">🥑</span>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY SECTION -->
+<section id="gallery" class="gallery-section">
+    <div class="container">
+        <div class="section-header">
+            <h2 class="section-title">Tropical Flavors Gallery</h2>
+            <p class="section-subtitle">A taste of our vibrant Mexican coastal cuisine</p>
+            <div class="tropical-divider">
+                <span class="taco">🌮</span>
+                <span class="pepper">🌶️</span>
+                <span class="avocado">🥑</span>
+            </div>
+        </div>
+
+        <div class="gallery-grid">
+            <!-- Image 1 -->
+            <div class="gallery-item" data-index="1">
+                <img src="assets\tacos.jpg" 
+                     alt="Authentic Mexican Tacos with fresh ingredients" 
+                     loading="lazy"
+                     class="gallery-image">
+                <div class="gallery-overlay">
+                    <div class="overlay-content">
+                        <span class="zoom-icon">🔍</span>
+                        <h4>Authentic Tacos</h4>
+                        <p>Fresh corn tortillas with traditional fillings</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image 2 -->
+            <div class="gallery-item" data-index="2">
+                <img src="assets\guacamole.jpg" 
+                     alt="Freshly made guacamole with chips" 
+                     loading="lazy"
+                     class="gallery-image">
+                <div class="gallery-overlay">
+                    <div class="overlay-content">
+                        <span class="zoom-icon">🔍</span>
+                        <h4>Fresh Guacamole</h4>
+                        <p>Made daily with ripe avocados</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image 3 -->
+            <div class="gallery-item" data-index="3">
+                <img src="assets\street corn.jpg" 
+                     alt="Colorful Mexican street corn (elote)" 
+                     loading="lazy"
+                     class="gallery-image">
+                <div class="gallery-overlay">
+                    <div class="overlay-content">
+                        <span class="zoom-icon">🔍</span>
+                        <h4>Street Corn</h4>
+                        <p>Classic elote with cheese and spices</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image 4 -->
+            <div class="gallery-item" data-index="4">
+                <img src="assets\quesadilla.jpg" 
+                     alt="Traditional Mexican quesadillas" 
+                     loading="lazy"
+                     class="gallery-image">
+                <div class="gallery-overlay">
+                    <div class="overlay-content">
+                        <span class="zoom-icon">🔍</span>
+                        <h4>Cheese Quesadillas</h4>
+                        <p>Grilled to perfection</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image 5 -->
+            <div class="gallery-item" data-index="5">
+                <img src="assets\frozen margarita fligths.jpg" 
+                     alt="Refreshing Mexican beverages" 
+                     loading="lazy"
+                     class="gallery-image">
+                <div class="gallery-overlay">
+                    <div class="overlay-content">
+                        <span class="zoom-icon">🔍</span>
+                        <h4>Tropical Drinks</h4>
+                        <p>Fresh horchata and jamaica</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image 6 -->
+            <div class="gallery-item" data-index="6">
+                <img src="assets\flan.jpg" 
+                     alt="Beautiful Mexican flan dessert" 
+                     loading="lazy"
+                     class="gallery-image">
+                <div class="gallery-overlay">
+                    <div class="overlay-content">
+                        <span class="zoom-icon">🔍</span>
+                        <h4>Flan Dessert</h4>
+                        <p>Traditional caramel custard</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image 7 -->
+            <div class="gallery-item" data-index="7">
+                <img src="assets\nachos.jpg" 
+                     alt="Vibrant nachos platter" 
+                     loading="lazy"
+                     class="gallery-image">
+                <div class="gallery-overlay">
+                    <div class="overlay-content">
+                        <span class="zoom-icon">🔍</span>
+                        <h4>Loaded Nachos</h4>
+                        <p>With all the toppings</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image 8 -->
+            <div class="gallery-item" data-index="8">
+                <img src="assets\ceviche.jpg" 
+                     alt="Fresh seafood ceviche" 
+                     loading="lazy"
+                     class="gallery-image">
+                <div class="gallery-overlay">
+                    <div class="overlay-content">
+                        <span class="zoom-icon">🔍</span>
+                        <h4>Seafood Ceviche</h4>
+                        <p>Fresh catch of the day</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Image 9 -->
+            <div class="gallery-item" data-index="9">
+                <img src="assets\lugar.jpg" 
+                     alt="Restaurant interior with tropical decor" 
+                     loading="lazy"
+                     class="gallery-image">
+                <div class="gallery-overlay">
+                    <div class="overlay-content">
+                        <span class="zoom-icon">🔍</span>
+                        <h4>Our Tropical Space</h4>
+                        <p>Cozy coastal atmosphere</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+
+    </div>
+</section>
+
+<!-- LIGHTBOX MODAL -->
+ <div class="lightbox" id="lightbox">
+    <div class="lightbox-content">
+        <button class="lightbox-close" id="lightbox-close">&times;</button>
+        <button class="lightbox-nav lightbox-prev" id="lightbox-prev">❮</button>
+        <button class="lightbox-nav lightbox-next" id="lightbox-next">❯</button>
+        
+        <div class="lightbox-image-container">
+            <img src="" alt="" id="lightbox-image">
+            <div class="lightbox-caption">
+                <h3 id="lightbox-title"></h3>
+                <p id="lightbox-description"></p>
+                <div class="lightbox-counter">
+                    <span id="current-index">1</span> / <span id="total-images">9</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- FOOTER -->
+<footer id="contact" class="main-footer">
+    <div class="container">
+        <!-- FOOTER CONTENT GRID -->
+        <div class="footer-grid">
+            <!-- COLUMN 1: BRAND & INFO -->
+            <div class="footer-column">
+                <div class="footer-brand">
+                    <h3 class="footer-logo">
+                        <span class="logo-icon">🌴</span> Taqueria Playa Tropical
+                    </h3>
+                    <p class="footer-tagline">Authentic Mexican food with tropical freshness in New Westminster, BC.</p>
+                </div>
+                
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <span class="contact-icon">📍</span>
+                        <div class="contact-text">
+                            <h4>Find Us</h4>
+                            <p>334- 6th Street<br>New Westminster, BC</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <span class="contact-icon">📞</span>
+                        <div class="contact-text">
+                            <h4>Call Us</h4>
+                            <p><a href="tel:604-544-5006">(604) 544-5006</a></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- COLUMN 2: HOURS SUMMARY -->
+            <div class="footer-column">
+                <h4 class="footer-title">Opening Hours</h4>
+                <div class="footer-hours">
+                    <div class="hours-summary">
+                        <div class="days">Monday - Sunday</div>
+                        <div class="times">11:00 a.m. – 9:00 p.m.</div>
+                    </div>
+                    <p class="hours-note">Open 7 days a week for lunch and dinner</p>
+                </div>
+                
+                <div class="footer-cta">
+                    <p>Craving our tropical flavors?</p>
+                    <a href="tel:604-544-5006" class="footer-btn">
+                        <span class="phone-icon">📞</span> Order Now
+                    </a>
+                </div>
+            </div>
+
+<!-- En el footer, reemplaza los SVG con estos más simples -->
+<div class="social-links">
+    <!-- Facebook con icono SVG simple -->
+    <a href="https://www.facebook.com/TaqueriaPlayaTropical" 
+       target="_blank" 
+       class="social-link facebook" 
+       aria-label="Visit our Facebook page">
+        <svg class="social-icon" width="24" height="24" viewBox="0 0 24 24">
+            <path d="M18.77 7.46H14.5v-1.9c0-.9.6-1.1 1-1.1h3V.5h-4.33C10.24.5 9.5 3.44 9.5 5.32v2.15h-3v4h3v12h5v-12h3.85l.42-4z"/>
+        </svg>
+        <span class="social-text">Facebook</span>
+    </a>
+    
+    <!-- Instagram con icono SVG simple -->
+    <a href="https://www.instagram.com/TaqueriaPlayaTropical" 
+       target="_blank" 
+       class="social-link instagram" 
+       aria-label="Visit our Instagram page">
+        <svg class="social-icon" width="24" height="24" viewBox="0 0 24 24">
+            <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+        </svg>
+        <span class="social-text">Instagram</span>
+    </a>
+</div>
+
+        <!-- FOOTER BOTTOM -->
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p class="copyright">
+                    © 2023 Taqueria Playa Tropical. All rights reserved. 
+                    <span class="separator">|</span> 
+                    Authentic Mexican Cuisine
+                </p>
+                <p class="design-credit">
+                    Crafted with <span class="heart">❤️</span> and fresh ingredients
+                </p>
+            </div>
+            
+            <!-- Tropical Decoration -->
+            <div class="footer-decoration">
+                <span class="deco-item">🌮</span>
+                <span class="deco-item">🍋</span>
+                <span class="deco-item">🌶️</span>
+                <span class="deco-item">🥑</span>
+                <span class="deco-item">🍹</span>
+            </div>
+        </div>
+    </div>
+</footer>
+
+
+<!-- Link to JavaScript -->
+    <script src="script.js"></script>
+</body>
+</html>
